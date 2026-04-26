@@ -1,0 +1,2 @@
+# ARI5121_TextProject_Mizzi_Jonathan
+Reproducing Transformer-Based Phishing Email Detection using DistilBERT
